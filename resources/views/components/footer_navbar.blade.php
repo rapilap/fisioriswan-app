@@ -1,3 +1,35 @@
+@php
+    $email = 'ermayaphysio@ermayaphysio.id';
+
+    $subject = 'Pengajuan Kerjasama Event';
+
+    $body =
+        "Halo, kami ingin mengajukan KOLABORASI!\n" .
+        "\nMohon isi data di bawah ini dengan benar dan teliti untuk pengajuan kolaborasi: \n" .
+        "\n=== DATA INSTANSI ===\n" .
+        "Nama Instansi: \n" .
+        "Alamat Lengkap Instansi: \n" .
+        "\n=== DATA ACARA ===\n" .
+        "Nama Acara: \n" .
+        "Alamat Lengkap Acara: \n" .
+        "\n=== PERIODE ACARA ===\n" .
+        "Tanggal Mulai (Contoh: DD/MM/YYYY): \n" .
+        "Tanggal Selesai (Contoh: DD/MM/YYYY): \n" .
+        "\n=== WAKTU OPERASIONAL ACARA ===\n" .
+        "Waktu Mulai (Contoh: HH:MM): \n" .
+        "Waktu Selesai (Contoh: HH:MM): \n" .
+        "\nTerima kasih, kami menunggu konfirmasi dari Anda.";
+
+    $gmailUrl =
+        'https://mail.google.com/mail/?view=cm&fs=1' .
+        '&to=' .
+        urlencode($email) .
+        '&su=' .
+        urlencode($subject) .
+        '&body=' .
+        urlencode($body);
+@endphp
+
 <footer
     class="bg-(--color-b1) pt-20 pb-10 px-[max(1.5rem,calc((100%-72rem)/2))] overflow-x-hidden text-white text-[14px] flex flex-col">
     <div class="w-full flex flex-col items-start justify-start gap-5 lg:flex-row lg:justify-between">
@@ -15,7 +47,7 @@
 
                 {{-- Text --}}
                 <span class="text-white text-[14px]">
-                    Menghadirkan fisioterapis dan tenaga kesehatan berpeangalaman langsung ke rumah Anda, tanpa antre
+                    Menghadirkan fisioterapis dan tenaga kesehatan berpengalaman langsung ke rumah Anda, tanpa antre
                     dan tanpa ribet.
                 </span>
 
@@ -61,9 +93,12 @@
                 <span class="text-white">
                     {{ '0' . substr(config('services.whatsapp.number'), 2) }}
                 </span>
-                <span class="text-white">
-                    ermayaphysio@hayoo.com
-                </span>
+                {{-- <span class="text-white">
+                    ermayaphysio@ermayaphysio.id
+                </span> --}}
+                <a href="{{ $gmailUrl }}" target="_blank" rel="noopener noreferrer">
+                    ermayaphysio@ermayaphysio.id
+                </a>
                 <span class="text-white">
                     Jl. Cicukang Barat, Katapang, Kabupaten Bandung
                 </span>
