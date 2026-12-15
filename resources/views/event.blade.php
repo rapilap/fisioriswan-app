@@ -59,11 +59,17 @@
     $message =
         "Halo, kami ingin mengajukan *Kolaborasi!*\n" .
         "\nMohon isi data di bawah ini dengan benar dan teliti untuk pengajuan kolaborasi: \n" .
+        "\n*DATA INSTANSI*\n" .
         "Nama Instansi: \n" .
         "Alamat Lengkap Instansi: \n" .
-        "\nTanggal *Mulai* (Contoh: DD/MM/YYYY): \n" .
+        "\n*DATA ACARA*\n" .
+        "Nama Acara: \n" .
+        "Alamat Lengkap Acara: \n" .
+        "\n*PERIODE ACARA*\n" .
+        "Tanggal *Mulai* (Contoh: DD/MM/YYYY): \n" .
+        "Tanggal *Selesai* (Contoh: DD/MM/YYYY): \n" .
+        "\n*WAKTU OPERASIONAL ACARA*\n" .
         "Waktu *Mulai* (Contoh: HH:MM): \n" .
-        "\nTanggal *Selesai* (Contoh: DD/MM/YYYY): \n" .
         "Waktu *Selesai* (Contoh: HH:MM): \n" .
         "\nTerima kasih, kami menunggu konfirmasi dari Anda.";
 
