@@ -70,16 +70,17 @@
                 Halaman
             </h1>
             <div class="flex flex-col items-start justify-start gap-2 lg:gap-5">
-                <a href="{{ route('beranda') }}" class="text-white hover:text-b4 transition-all duration-300">
+                <a href="{{ route('beranda') }}" class="text-white hover:text-(--color-b5) transition-all duration-300">
                     Beranda
                 </a>
-                <a href="{{ route('layanan') }}" class="text-white hover:text-b4 transition-all duration-300">
+                <a href="{{ route('layanan') }}" class="text-white hover:text-(--color-b5) transition-all duration-300">
                     Layanan Kami
                 </a>
-                <a href="{{ route('event') }}" class="text-white hover:text-b4 transition-all duration-300">
+                <a href="{{ route('event') }}" class="text-white hover:text-(--color-b5) transition-all duration-300">
                     Event & Kolaborasi
                 </a>
-                <a href="{{ route('testimoni') }}" class="text-white hover:text-b4 transition-all duration-300">
+                <a href="{{ route('testimoni') }}"
+                    class="text-white hover:text-(--color-b5) transition-all duration-300">
                     Testimoni
                 </a>
             </div>
@@ -96,9 +97,13 @@
                 {{-- <span class="text-white">
                     ermayaphysio@ermayaphysio.id
                 </span> --}}
-                <a href="{{ $gmailUrl }}" target="_blank" rel="noopener noreferrer">
-                    ermayaphysio@ermayaphysio.id
-                </a>
+                <div class="flex flex-row">
+                    <span>Email:</span>
+                    <a href="{{ $gmailUrl }}" target="_blank" rel="noopener noreferrer"
+                        class="text-white hover:text-(--color-b5) transition-all duration-300 ml-1">
+                        ermayaphysio@ermayaphysio.id
+                    </a>
+                </div>
                 <span class="text-white">
                     Jl. Cicukang Barat, Katapang, Kabupaten Bandung
                 </span>
