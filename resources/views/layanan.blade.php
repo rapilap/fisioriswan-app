@@ -144,17 +144,17 @@
                     class="reveal grid w-full grid-cols-1 gap-4 sm:gap-10
                     sm:grid-cols-2 lg:grid-cols-3 items-center justify-center">
 
-                    <x-package-card title="Kunjungan Tunggal" price="Rp 450rb" unit="kunjungan" :features="['1x kunjungan, 45-60 menit', 'Infrared / Ultrasound / TENS', 'Bebas pilih tanggal']" />
+                    <x-package-card title="Kunjungan Tunggal" price="Rp 400 rb" unit="kunjungan" :features="['1x kunjungan, 60-90 menit', 'Infrared / Ultrasound / TENS', 'Bebas pilih tanggal']" />
 
-                    <x-package-card title="Paket Reguler" price="Rp 1,2jt" unit="4 kunjungan" :features="[
-                        '4x kunjungan, 45-60 menit',
+                    <x-package-card title="Paket Reguler" price="Rp 1,4 jt" unit="4 kunjungan" :features="[
+                        '4x kunjungan, 60-90 menit',
                         'Fisioterapis tetap yang sama',
                         'Evaluasi progres tiap sesi',
                     ]" />
 
-                    <x-package-card title="Paket Intensif" price="Rp 3jt" unit="8 kunjungan" :features="['8x kunjungan, 45-60 menit', 'Rencana pemulihan personal', 'Prioritas penjadwalan']" />
+                    <x-package-card title="Paket Intensif" price="Rp 2,6 jt" unit="8 kunjungan" :features="['8x kunjungan, 60-90 menit', 'Rencana pemulihan personal', 'Prioritas penjadwalan']" />
 
-                    <x-package-card title="Paket Intensif+" price="Rp 4,2jt" unit="12 kunjungan" :features="['12x kunjungan, 45-60 menit', 'Infrared / Ultrasound / TENS', 'Bebas pilih tanggal']" />
+                    <x-package-card title="Paket Intensif+" price="Rp 3,6 jt" unit="12 kunjungan" :features="['12x kunjungan, 60-90 menit', 'Infrared / Ultrasound / TENS', 'Bebas pilih tanggal']" />
 
                     <x-package-card title="Fisioterapi Event"
                         description="Pesan Ermaya untuk acara Anda!
