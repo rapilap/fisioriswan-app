@@ -5,7 +5,7 @@
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
-@custom-variant dark (&:where(.dark, .dark));
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
     color-scheme: light;
@@ -16,6 +16,7 @@
     --bg-point: #000080;
     --bg-shadow: #e8ede3;
     --bg-date: #55625a;
+    --bg-logo: #000080;
 
     --text-primary: #121212;
     --text-title: #1e271f;
@@ -55,6 +56,7 @@
     --bg-point: #d4a52a;
     --bg-shadow: #101a2e;
     --bg-date: #0a1120;
+    --bg-logo: #0d1526;
 
     --text-primary: #e8effa;
     --text-title: #f5f8ff;
