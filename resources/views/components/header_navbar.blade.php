@@ -30,7 +30,8 @@
 
         <div class="flex items-center justify-center gap-4.5">
             <div class="flex flex-row items-center justify-center gap-4.5">
-                <a href="https://www.instagram.com/fisioawan?jplx=MWY5NXk4cHZ2ZzhsYg==" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.instagram.com/fisioawan?jplx=MWY5NXk4cHZ2ZzhsYg==" target="_blank"
+                    rel="noopener noreferrer">
                     <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1.25em" viewBox="0 0 1024 1024">
                         <path d="M0 0h1024v1024H0z" fill="none" />
                         <path fill="currentColor"
@@ -46,8 +47,8 @@
         class="flex items-center justify-between gap-3 w-full py-3 px-4 sm:px-6 lg:grow lg:py-2 lg:px-[max(1.5rem,calc((100%-72rem)/2))]">
         {{-- Logo --}}
         <a href="{{ route('beranda') }}" class="flex flex-row items-center justify-center gap-2.5">
-            <div class="flex items-center justify-center gap-5 bg-(--color-b1) text-white p-2 rounded-md">
-                @include('components.icon', ['name' => 'home', 'class' => 'w-[1em] h-[1em]'])
+            <div class="flex items-center justify-center gap-5 text-white p-2 rounded-md">
+                @include('components.logo-icon')
             </div>
             <h1 class="font-bold text-[20px] font-fraunces">
                 Ermaya Physio

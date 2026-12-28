@@ -36,10 +36,17 @@
         <div class="flex flex-col justify-start gap-5 items-start w-full lg:w-[50%]">
             <div class="flex flex-col items-start justify-start gap-3">
                 {{-- Logo --}}
-                <a href="{{ route('beranda') }}" class="flex flex-row items-start justify-start gap-2">
-                    <div class="flex items-start justify-start gap-5 bg-(--color-b1) text-white py-2 pr-2 rounded-md">
-                        @include('components.icon', ['name' => 'home', 'class' => 'w-[1em] h-[1em]'])
+                <a href="{{ route('beranda') }}" class="flex flex-row items-center justify-start gap-2">
+
+                    <div
+                        class="flex items-center justify-center
+                bg-(--color-b1) text-white
+                py-2 rounded-md">
+
+                        @include('components.logo-icon')
+
                     </div>
+
                     <h1 class="font-bold text-[20px] text-white font-fraunces">
                         Ermaya Physio
                     </h1>
