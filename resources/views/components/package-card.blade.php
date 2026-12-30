@@ -59,15 +59,17 @@
 
     {{-- Tombol selalu berada di bawah --}}
     @php
-        $message =
-            "Halo, saya tertarik dengan paket *{$title}*\n" .
-            "\nMohon isi data diri di bawah ini dengan benar dan teliti untuk pemesanan: \n" .
-            "Nama Lengkap: \n" .
-            "Alamat Lengkap: \n" .
-            "Tanggal Mulai (Contoh: DD/MM/YYYY): \n" .
-            "Waktu Mulai (Contoh: HH:MM): \n" .
-            "\nTerima kasih, saya menunggu konfirmasi dari Anda.";
-        $whatsappUrl = 'https://wa.me/' . config('services.whatsapp.number') . '?text=' . urlencode($message);
+        // $message =
+        //     "Halo, saya tertarik dengan paket *{$title}*\n" .
+        //     "\nMohon isi data diri di bawah ini dengan benar dan teliti untuk pemesanan: \n" .
+        //     "Nama Lengkap: \n" .
+        //     "Tanggal Lahir: \n" .
+        //     "Alamat Lengkap: \n" .
+        //     "Jam Visit: \n" .
+        //     "Keluhan: \n" .
+        //     "\nTerima kasih, saya menunggu konfirmasi dari Anda.";
+        // $whatsappUrl = 'https://wa.me/' . config('services.whatsapp.number') . '?text=' . urlencode($message);
+        $whatsappUrl = wa_chat_template($title);
     @endphp
 
     <a href="{{ $whatsappUrl }}"
