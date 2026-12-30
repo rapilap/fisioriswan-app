@@ -47,7 +47,7 @@
         class="flex items-center justify-between gap-3 w-full py-3 px-4 sm:px-6 lg:grow lg:py-2 lg:px-[max(1.5rem,calc((100%-72rem)/2))]">
         {{-- Logo --}}
         <a href="{{ route('beranda') }}" class="flex flex-row items-center justify-center gap-2.5">
-            <div class="flex items-center justify-center gap-5 text-white p-2 rounded-md">
+            <div class="flex items-center justify-center gap-5 text-white rounded-md">
                 @include('components.logo-icon')
             </div>
             <h1 class="font-bold text-[20px] font-fraunces">

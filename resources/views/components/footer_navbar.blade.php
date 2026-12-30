@@ -43,7 +43,8 @@
                 bg-(--color-b1) text-white
                 py-2 rounded-md">
 
-                        @include('components.logo-icon')
+                        <img src="{{ asset('images/logo/logo-ermaya-light.png') }}" alt="Logo Ermaya Physio"
+                            class="w-12 h-12 shrink-0 object-contain" />
 
                     </div>
 
