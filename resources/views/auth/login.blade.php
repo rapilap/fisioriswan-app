@@ -15,8 +15,9 @@
         <div class="flex-1 min-h-0 w-full bg-(--color-login) rounded-br-[3rem] lg:rounded-2xl text-white p-6">
             <div class="flex h-full flex-col items-start justify-center gap-3">
                 <div class="flex justify-center items-center gap-3">
-                    <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-white text-(--color-login)">
-                        @include('components.icon', ['name' => 'home', 'class' => 'w-[18px] h-[18px]'])
+                    <span class="flex h-9 w-9 items-center justify-center rounded-lg text-(--color-login)">
+                        <img src="{{ asset('images/logo/logo-ermaya-light.png') }}" alt="Logo Ermaya Physio"
+                            class="w-12 h-12 shrink-0 object-contain" />
                     </span>
 
                     <h1 class="font-fraunces text-xl font-bold">
